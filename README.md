@@ -76,7 +76,7 @@ In summary, the architecture of this plugin can be visualized as shown in the di
 ### 📦 Installation
 
 > ❗️ IMPORTANT: As mentioned earlier, this plugin serves as a replacement for `typescript-language-server`,
-> so you should remove the `nvim-lspconfig` setup for it.
+> so you should remove any existing setup for it.
 
 #### ⚡️ Requirements
 
@@ -90,7 +90,7 @@ In summary, the architecture of this plugin can be visualized as shown in the di
 ```lua
 {
   "pmizio/typescript-tools.nvim",
-  dependencies = { "nvim-lua/plenary.nvim", "neovim/nvim-lspconfig" },
+  dependencies = { "nvim-lua/plenary.nvim" },
   opts = {},
 }
 ```
